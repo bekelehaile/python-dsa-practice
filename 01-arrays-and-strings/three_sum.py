@@ -6,12 +6,11 @@ description:
 approach:
 
 
-time complexity: O(n)
-space complexity: O(n)
-
+time complexity: O(n2)
+space complexity: O(1)
 """
 
-def three_sum(nums):
+def three_sum(nums:list)->list:
     nums.sort()
     result = []
 
@@ -44,5 +43,5 @@ def three_sum(nums):
 
 
 if __name__ == "__main__":
-    nums = [-1, 0, 1, 2, -1, -4]
-    print(three_sum(nums))
+    my_nums = [-1, 0, 1, 2, -1, -4]
+    print(three_sum(my_nums))
